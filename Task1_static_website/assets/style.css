@@ -1,0 +1,290 @@
+:root{
+  --primary:#003366;
+  --accent:#0055a5;
+  --bg:#f5f7fa;
+  --card:#ffffff;
+  --text:#111;
+}
+
+*{
+  box-sizing:border-box
+}
+
+body{
+    margin:0;
+    font-family:Arial,Helvetica,sans-serif;
+    background:var(--bg);
+    color:var(--text);
+    transition:background .25s,color .25s
+}
+
+.dark{
+    --bg:#121212;
+    --card:#1f1f1f;--text:#eee
+}
+
+
+header{
+  background:var(--primary);
+  color:white;
+  padding:10px 15px
+
+}
+
+header .topbar{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px
+}
+
+header h1{
+  margin:0;
+  font-size:20px
+}
+
+.img-responsive{
+  display: block;
+  max-width: 10%;
+  height: 10%;
+  margin: 0 auto;
+}
+.controls{
+  display:flex;
+  gap:8px;
+  align-items:center
+}
+
+.controls input[type=search]{
+  padding:6px;
+  border-radius:4px;
+  border:1px solid rgba(255,255,255,0.2)
+}
+
+.controls button{
+  background:transparent;
+  border:none;
+  color:white;
+  font-size:16px;
+  cursor:pointer
+}
+
+nav{
+  background:var(--primary);
+  padding:8px;
+  text-align:center
+}
+
+nav a{
+  color:white;
+  margin:0 8px;
+  text-decoration:none;
+  font-weight:600
+}
+
+.hero{
+  background:var(--accent);
+  color:white;
+  padding:40px;
+  text-align:center
+}
+
+main{
+  padding:20px
+}
+
+.cards-overview{
+  display:flex;
+  gap:16px;
+  flex-wrap:wrap
+
+}
+
+.card{
+  background:var(--card);
+  padding:15px;
+  border-radius:8px;
+  box-shadow:0 2px 6px rgba(0,0,0,0.08);
+  width:calc(33% - 12px)
+}
+
+.card h3{
+  margin-top:0
+}
+
+.gallery{
+  display:flex;
+  gap:10px;
+  flex-wrap:wrap
+}
+
+.gallery figure{
+  width:100%;
+  margin:0
+}
+
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(450px, 1fr)); /* bigger width */
+    gap: 15px;
+    padding: 20px;
+}
+
+/* Each image box */
+.gallery figure {
+    background: #ecf3fb;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+    text-align: center;
+}
+
+/* Image adjust */
+.gallery img {
+    width: 100%;
+    height: 230px;        /* BIG images */
+    object-fit: cover;    /* perfect crop */
+    display: block;
+}
+
+
+
+.cards{
+  display:flex;
+  gap:16px;
+  flex-wrap:wrap
+}
+
+.contact-form{
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+  max-width:420px
+}
+
+.contact-form input,.contact-form textarea{
+  padding:8px;
+  border-radius:6px;
+  border:1px solid #ccc
+}
+
+
+/* Page background 
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #f4f6f9;
+  margin: 0;
+  padding: 0;
+}*/
+
+/* Main container */
+main.content {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 20px;
+}
+
+/* Heading */
+h2 {
+  text-align: center;
+  color: #0b3c5d; /* dark govt blue */
+  margin-bottom: 20px;
+  border-bottom: 3px solid #0b3c5d;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+/* Form box */
+.contact-form {
+  background-color: #ffffff;
+  padding: 25px;
+  border: 1px solid #dcdcdc;
+  border-radius: 5px;
+}
+
+/* Inputs & textarea */
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #b5b5b5;
+  border-radius: 4px;
+  font-size: 15px;
+}
+
+/* Focus effect (simple govt style) */
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #0b3c5d;
+  outline: none;
+  background-color: #f1f7fb;
+}
+
+/* Textarea height */
+.contact-form textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+/* Submit Button */
+.contact-form button {
+  background-color: #0b3c5d;
+  color: #ffffff;
+  padding: 10px 22px;
+  border: none;
+  border-radius: 4px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+/* Hover effect */
+.contact-form button:hover {
+  background-color: #062a40;
+}
+
+/* Contact info section */
+.contact-info {
+  margin-top: 25px;
+  padding: 15px;
+  background-color: #e9f0f5;
+  border-left: 5px solid #0b3c5d;
+}
+
+/* Contact info headings */
+.contact-info h3 {
+  margin: 0 0 5px;
+  color: #0b3c5d;
+}
+
+/* Contact info text */
+.contact-info p {
+  margin: 0 0 15px;
+  font-size: 14px;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .contact-form button {
+    width: 100%;
+  }
+}
+
+
+
+
+
+footer{
+  background:var(--primary);
+  color:white;
+  padding:10px;
+  text-align:center;
+  margin-top:20px
+}
+
+@media(max-width:800px){
+  .card, .gallery figure{width:100%}
+  header .topbar{flex-direction:column;align-items:flex-start}
+}

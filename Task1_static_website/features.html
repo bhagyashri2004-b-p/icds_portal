@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Features - ICDS</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header>
+  <div class="topbar">
+    <h1 id="title" data-en="ICDS Information Portal" data-mr="ICDS माहिती पोर्टल">ICDS Information Portal</h1>
+    <div class="controls">
+      <input type="search" id="searchBar" placeholder="Search..."  oninput="doSearch(this.value)">
+      <button type="button" id="themeBtn" onclick="toggleTheme()" title="Toggle theme">🌙</button>
+      <button type="button" id="langBtn" onclick="toggleLang()" title="Toggle language">MR/EN</button>
+      <button type="button" onclick="downloadPDF()" title="Download PDF">📄</button>
+    </div>
+  </div>
+  <nav>
+    <a href="index.html" data-en="Home" data-mr="मुख्यपृष्ठ">Home</a>
+    <a href="about.html" data-en="About" data-mr="माहिती">About</a>
+    <a href="features.html" data-en="Features" data-mr="वैशिष्ट्ये" class="active">Features</a>
+    <a href="gallery.html" data-en="Gallery" data-mr="गॅलरी">Gallery</a>
+    <a href="schemes.html" data-en="Schemes" data-mr="योजना">Schemes</a>
+    <a href="contact.html" data-en="Contact" data-mr="संपर्क">Contact</a>
+    <a href="login.html" data-en="Login" data-mr="लॉगिन">Login</a>
+  </nav>
+</header>
+<main id="searchable" class="content">
+  <h2 data-en="ICDS Features" data-mr="मुख्य वैशिष्ट्ये">ICDS Features</h2>
+  <ul>
+    <li data-en="Integrated Approach for Child Development
+ICDS provides health, nutrition, and early education together under one programme." data-mr="संपूर्ण बालविकासाची योजना-
+मुलांचे आरोग्य, पोषण आणि पूर्व-प्राथमिक शिक्षण एकत्रितपणे दिले जाते.">Integrated Approach for Child Development
+ICDS provides health, nutrition, and early education together under one programme.</li>
+
+    <li data-en="Services Through Anganwadi Centres
+Anganwadi centres are set up in every village/urban area.
+These centres are run by Anganwadi Workers and Helpers." data-mr="अंगणवाडी केंद्रांद्वारे सेवा-
+देशभरातील प्रत्येक गावात/भागात अंगणवाडी केंद्र चालते.
+सेविका आणि मदतनीस स्थानिक पातळीवर काम करतात.">Services Through Anganwadi Centres
+Anganwadi centres are set up in every village/urban area.
+These centres are run by Anganwadi Workers and Helpers.</li>
+
+    <li data-en="Supplementary Nutrition
+Children, pregnant women, and lactating mothers receive nutritious food to reduce malnutrition." data-mr="पूरक पोषणाची सुविधा
+कुपोषण कमी करण्यासाठी मुलांना, गर्भवती आणि स्तनपान करणाऱ्या महिलांना पौष्टिक आहार दिला जातो.">Supplementary Nutrition
+Children, pregnant women, and lactating mothers receive nutritious food to reduce malnutrition.</li>
+
+    <li data-en="Pre-School Education (PSE)
+Children aged 3–6 years get play-based learning to prepare them for primary school." data-mr="पूर्व-प्राथमिक शिक्षण (Pre-school Education)
+3–6 वर्ष मुलांसाठी खेळावर आधारित शिक्षण दिले जाते.
+मुलांना शाळेसाठी तयार करणे हे उद्दिष्ट.">Pre-School Education (PSE)
+Children aged 3–6 years get play-based learning to prepare them for primary school.</li>
+
+    <li data-en="Regular Health Check-ups
+Children’s weight, height, and overall health are checked frequently.
+Growth charts are maintained." data-mr="आरोग्य तपासणी
+मुलांचे वजन, उंची, आरोग्याची नियमित तपासणी.
+वाढीचे चार्ट ठेवले जातात.">Regular Health Check-ups
+Children’s weight, height, and overall health are checked frequently.
+Growth charts are maintained.</li>
+
+    <li data-en="Immunization Support
+Anganwadi centres coordinate with the health department to ensure timely immunization of children." data-mr="लसीकरणाचा समन्वय
+आरोग्य विभागासोबत सहयोग करून मुलांचे लसीकरण केले जाते.">Immunization Support
+Anganwadi centres coordinate with the health department to ensure timely immunization of children.</li>
+
+    <li data-en="Referral Services
+Children or women with serious health issues are referred to nearby hospitals for proper treatment." data-mr="रेफरल सेवा (Referral Services)
+गंभीर आजार किंवा विशेष उपचार आवश्यक असल्यास मुलांना किंवा महिलांना जवळच्या हॉस्पिटलमध्ये पाठवले जाते.">Referral Services
+Children or women with serious health issues are referred to nearby hospitals for proper treatment.</li>
+
+    <li data-en="Health and Nutrition Education
+Mothers and families are guided about hygiene, nutrition, breastfeeding, and child care practices." data-mr="आरोग्य आणि पोषण शिक्षण
+मातांना आणि कुटुंबांना स्वच्छता, पोषण, स्तनपान, आणि आरोग्यविषयक मार्गदर्शन.">Health and Nutrition Education
+Mothers and families are guided about hygiene, nutrition, breastfeeding, and child care practices.</li>
+
+    <li data-en="Community Participation
+Local bodies like families, women’s groups, Gram Panchayats, and NGOs participate actively in the programme." data-mr="समुदाय सहभाग (Community Participation)
+कुटुंबे, ग्रामपंचायत, महिला मंडळ, स्वयंसेवी संस्था यांच्या सहभागाने कार्यक्रम राबवला जातो.">Community Participation
+Local bodies like families, women’s groups, Gram Panchayats, and NGOs participate actively in the programme.</li>
+  </ul>
+</main>
+<footer><p>© 2025 ICDS Information Portal</p></footer>
+<script src="assets/script.js"></script>
+</body>
+</html>

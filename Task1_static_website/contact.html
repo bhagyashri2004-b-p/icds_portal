@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Contact - ICDS</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header>
+  <div class="topbar">
+    <h1 id="title" data-en="ICDS Information Portal" data-mr="ICDS माहिती पोर्टल">ICDS Information Portal</h1>
+    <div class="controls">
+      <input type="search" id="searchBar" placeholder="Search..." oninput="doSearch(this.value)">
+      <button type="button" id="themeBtn" onclick="toggleTheme()" title="Toggle theme">🌙</button>
+      <button type="button" id="langBtn" onclick="toggleLang()" title="Toggle language">MR/EN</button>
+      <button type="button" onclick="downloadPDF()" title="Download PDF">📄</button>
+    </div>
+  </div>
+  <nav>
+    <a href="index.html" data-en="Home" data-mr="मुख्यपृष्ठ">Home</a>
+    <a href="about.html" data-en="About" data-mr="माहिती">About</a>
+    <a href="features.html" data-en="Features" data-mr="वैशिष्ट्ये">Features</a>
+    <a href="gallery.html" data-en="Gallery" data-mr="गॅलरी">Gallery</a>
+    <a href="schemes.html" data-en="Schemes" data-mr="योजना">Schemes</a>
+    <a href="contact.html" data-en="Contact" data-mr="संपर्क" class="active">Contact</a>
+    <a href="login.html" data-en="Login" data-mr="लॉगिन">Login</a>
+  </nav>
+</header>
+
+<main id="searchable" class="content">
+  <h2 data-en="Contact Us" data-mr="संपर्क करा">Contact Us</h2>
+
+  <form class="contact-form" onsubmit="event.preventDefault(); alertContact();">
+    <input type="text" placeholder="Your Name" placeholder-mr="तुमचे नाव" required>
+    <input type="email" placeholder="Your Email" placeholder-mr="तुमचा ईमेल" required>
+    <textarea placeholder="Your Message" placeholder-mr="तुमचा संदेश" required></textarea>
+    <button type="submit" data-en="Submit" data-mr="पाठवा">Submit</button>
+  </form>
+
+  <section class="contact-info">
+    <h3 data-en="Address" data-mr="पत्ता">Address</h3>
+    <p data-en="Block Office, District, State - PIN" data-mr="ब्लॉक कार्यालय, जिल्हा, राज्य - PIN">
+      Block Office, District, State - PIN</p>
+
+    <h3 data-en="Phone" data-mr="फोन">Phone</h3>
+    <p>+91-XXXXXXXXXX</p>
+  </section>
+</main>
+
+<footer><p>© 2025 ICDS Information Portal</p></footer>
+<script src="assets/script.js"></script>
+</body>
+</html>

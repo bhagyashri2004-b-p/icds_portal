@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Schemes - ICDS</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header>
+  <div class="topbar">
+    <h1 id="title" data-en="ICDS Information Portal" data-mr="ICDS माहिती पोर्टल">ICDS Information Portal</h1>
+    <div class="controls">
+      <input type="search" id="searchBar" placeholder="Search..."  oninput="doSearch(this.value)">
+      <button type="button" id="themeBtn" onclick="toggleTheme()" title="Toggle theme">🌙</button>
+      <button type="button" id="langBtn" onclick="toggleLang()" title="Toggle language">MR/EN</button>
+      <button type="button" onclick="downloadPDF()" title="Download PDF">📄</button>
+    </div>
+  </div>
+  <nav>
+    <a href="index.html" data-en="Home" data-mr="मुख्यपृष्ठ">Home</a>
+    <a href="about.html" data-en="About" data-mr="माहिती">About</a>
+    <a href="features.html" data-en="Features" data-mr="वैशिष्ट्ये">Features</a>
+    <a href="gallery.html" data-en="Gallery" data-mr="गॅलरी">Gallery</a>
+    <a href="schemes.html" data-en="Schemes" data-mr="योजना" class="active">Schemes</a>
+    <a href="contact.html" data-en="Contact" data-mr="संपर्क">Contact</a>
+    <a href="login.html" data-en="Login" data-mr="लॉगिन">Login</a>
+  </nav>
+</header>
+
+<main id="searchable" class="cards">
+  <div class="card">
+    <h3 data-en="Anganwadi Services" data-mr="अंगणवाडी सेवा">Anganwadi Services</h3>
+    <p data-en="Local anganwadi centers provide nutrition, preschool activities, and health checkups." data-mr="स्थानिक अंगणवाडी केंद्र पोषण, पूर्व-शाळा उपक्रम आणि आरोग्य तपासण्या पुरवतात.">
+      Local anganwadi centers provide nutrition, preschool activities, and health checkups.
+    </p>
+  </div>
+
+  <div class="card">
+    <h3 data-en="POSHAN / PM Poshan" data-mr="पोशन / पीएम पोषण">POSHAN / PM Poshan</h3>
+    <p data-en="National mission for improving nutritional outcomes for children, pregnant women and lactating mothers." data-mr="बालक, गर्भवती व स्तनपान करणाऱ्या मातांसाठी पोषण सुधारण्यासाठी राष्ट्रीय मोहिम.">
+      National mission for improving nutritional outcomes for children, pregnant women and lactating mothers.
+    </p>
+  </div>
+
+  <div class="card">
+    <h3 data-en="Beti Bachao" data-mr="बेटी बचाओ">Beti Bachao</h3>
+    <p data-en="Programs aimed at improving girl child welfare and education." data-mr="मुलींच्या कल्याण व शिक्षणासाठी कार्यक्रम.">Programs aimed at improving girl child welfare and education.</p>
+  </div>
+
+
+  <div class="card">
+    <h3 data-en="PM Matru Vandana Yojana (PMMVY)" data-mr="प्रधानमंत्री मातृ वंदना योजना (PMMVY)">PM Matru Vandana Yojana (PMMVY)</h3>
+    <p data-en="To provide financial assistance to pregnant women for proper health, nutrition, and safe delivery.
+    ₹5,000 financial support for the first live birth.
+    Encourages regular check-ups and healthy nutrition." 
+    data-mr="गर्भवती महिलांना आर्थिक सहाय्य देऊन योग्य आहार, तपासण्या आणि सुरक्षित प्रसूती सुनिश्चित करणे.
+
+    पहिल्या बाळासाठी ₹5,000 आर्थिक मदत.
+    गर्भवती महिलांना योग्य पोषण व आरोग्य तपासणी मिळण्यास मदत.">
+      To provide financial assistance to pregnant women for proper health, nutrition, and safe delivery.
+    ₹5,000 financial support for the first live birth.
+    Encourages regular check-ups and healthy nutrition.
+    </p>
+  </div>
+
+
+  <div class="card">
+    <h3 data-en="Sukanya Samriddhi Yojana (SSY)" data-mr="सुकन्या समृद्धी योजना">Beti Bachao</h3>
+    <p data-en="A savings scheme for the future of girl children.
+    1. Girls below 10 years can be enrolled.
+    2. Highest interest rate among government schemes.
+    3. Money can be used for education or marriage." 
+    data-mr="मुलींच्या भविष्यासाठी सुरक्षित बचत योजना.
+
+    १. 10 वर्षांखालील मुलीसाठी खाते उघडता येते.
+    २. सर्वाधिक व्याजदर असलेली सरकारी योजना.
+    ३. पैसे मुलीच्या शिक्षण वा लग्नासाठी वापरता येतात.">A savings scheme for the future of girl children.
+    1. Girls below 10 years can be enrolled.
+    2. Highest interest rate among government schemes.
+    3. Money can be used for education or marriage.</p>
+  </div>
+
+
+
+  <div class="card">
+    <h3 data-en="Child Protection Scheme (ICPS)" data-mr="बाल संरक्षण योजना (ICPS)">Child Protection Scheme (ICPS)</h3>
+    <p data-en="To protect children from abuse, child labour, trafficking, and exploitation.
+
+*Services:
+1. Child care institutions
+2. Child helplines
+3. Rehabilitation and support" 
+    data-mr="मुलांना अत्याचार, बालमजुरी, तस्करी, शोषण यापासून संरक्षण देणे.
+
+*सेवा:
+१. बालसुधारगृहे
+२. बालसहाय्यता हेल्पलाइन
+३. मुलांचे पुनर्वसन व संरक्षण.">To protect children from abuse, child labour, trafficking, and exploitation.
+
+*Services:
+1. Child care institutions
+2. Child helplines
+3. Rehabilitation and support" </p>
+  </div>
+
+
+</main>
+
+<footer><p>© 2025 ICDS Information Portal</p></footer>
+<script src="assets/script.js"></script>
+</body>
+</html>

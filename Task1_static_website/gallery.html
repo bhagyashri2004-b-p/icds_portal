@@ -1,0 +1,60 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Gallery - ICDS</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header>
+  <div class="topbar">
+    <h1 id="title" data-en="ICDS Information Portal" data-mr="ICDS माहिती पोर्टल">ICDS Information Portal</h1>
+    <div class="controls">
+      <input type="search" id="searchBar" placeholder="Search..." oninput="doSearch(this.value)">
+      <button type="button" id="themeBtn" onclick="toggleTheme()" title="Toggle theme">🌙</button>
+      <button type="button" id="langBtn" onclick="toggleLang()" title="Toggle language">MR/EN</button>
+      <button type="button" onclick="downloadPDF()" title="Download PDF">📄</button>
+    </div>
+  </div>
+  <nav>
+    <a href="index.html" data-en="Home" data-mr="मुख्यपृष्ठ">Home</a>
+    <a href="about.html" data-en="About" data-mr="माहिती">About</a>
+    <a href="features.html" data-en="Features" data-mr="वैशिष्ट्ये">Features</a>
+    <a href="gallery.html" data-en="Gallery" data-mr="गॅलरी" class="active">Gallery</a>
+    <a href="schemes.html" data-en="Schemes" data-mr="योजना">Schemes</a>
+    <a href="contact.html" data-en="Contact" data-mr="संपर्क">Contact</a>
+    <a href="login.html" data-en="Login" data-mr="लॉगिन">Login</a>
+  </nav>
+</header>
+
+<main id="searchable" class="gallery">
+
+  <figure>
+    <a href="https://en.wikipedia.org/wiki/Anganwadi">
+    <img src="assets/images/img1.png" alt="Anganwadi center">
+    <figcaption data-en="Anganwadi center" data-mr="अंगणवाडी केंद्र">Anganwadi center</figcaption></a>
+  </figure>
+
+  <figure>
+    <a href="https://www.slideshare.net/slideshow/integrated-child-developmental-schemeicds/14128239">
+    <img src="assets/images/img2.png" alt="Health checkup">
+    <figcaption data-en="Health checkup" data-mr="आरोग्य तपासणी">Health checkup</figcaption></a>
+  </figure>
+
+  <figure>
+    <a href="https://www.pib.gov.in/newsite/printrelease.aspx?relid=104046">
+    <img src="assets/images/img3.png" alt="Nutrition meal">
+    <figcaption data-en="Nutrition meal" data-mr="पोषण आहार">Nutrition meal</figcaption></a>
+  </figure>
+
+  <figure>
+    <a href="https://www.mohfw.gov.in/sites/default/files/245453521061489663873.pdf">
+    <img src="assets/images/img4.png" alt="Immunization">
+    <figcaption data-en="Immunization" data-mr="लसीकरण / टीकाकरण"></figcaption></a>
+  </figure>
+</main>
+
+<footer><p>© 2025 ICDS Information Portal</p></footer>
+<script src="assets/script.js"></script>
+</body>
+</html>

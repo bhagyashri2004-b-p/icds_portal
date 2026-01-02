@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Home - ICDS</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header>
+  <div class="topbar">
+    <h1 id="title" data-en="ICDS Information Portal" data-mr="ICDS माहिती पोर्टल">ICDS Information Portal</h1>
+    <div class="controls">
+      <input type="search" id="searchBar" placeholder="Search..." oninput="doSearch(this.value)">
+      <button type="button" id="themeBtn" onclick="toggleTheme()" title="Toggle theme">🌙</button>
+      <button type="button" id="langBtn" onclick="toggleLang()" title="Toggle language">Marathi/English</button>
+      <button type="button" onclick="downloadPDF()" title="Download PDF">📄</button>
+    </div>
+  </div>
+  <nav>
+    <a href="index.html" data-en="Home" data-mr="मुख्यपृष्ठ">Home</a>
+    <a href="about.html" data-en="About" data-mr="माहिती">About</a>
+    <a href="features.html" data-en="Features" data-mr="वैशिष्ट्ये">Features</a>
+    <a href="gallery.html" data-en="Gallery" data-mr="गॅलरी">Gallery</a>
+    <a href="schemes.html" data-en="Schemes" data-mr="योजना">Schemes</a>
+    <a href="contact.html" data-en="Contact" data-mr="संपर्क">Contact</a>
+    <a href="login.html" data-en="Login" data-mr="लॉगिन">Login</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/1/1f/ICDS_1.svg" alt="Example" class="img-responsive">
+    <h2 data-en="Integrated Child Development Services" data-mr="एकात्मिक बाल विकास सेवा">Integrated Child Development Services</h2>
+    <p data-en="Government initiative for child welfare, nutrition & development."
+       data-mr="लहान मुलांचे पोषण, आरोग्य आणि विकासासाठी सरकारची योजना.">
+       Government initiative for child welfare, nutrition & development.
+    </p>
+    <button onclick="learnMore()">Learn More</button>
+  </section>
+
+  <section class="cards-overview" id="searchable">
+    <article class="card" data-en-title="Nutrition Support" data-mr-title="पोषण सहाय्य">
+      <h3 data-en="Nutrition Support" data-mr="पोषण सहाय्य">Nutrition Support</h3>
+      <p data-en="Supplementary nutrition and counseling.
+      Nutrition support means providing balanced and nutritious food to children, 
+      pregnant women, and lactating mothers to prevent malnutrition, anemia, and poor growth." data-mr="पूरक पोषण आणि सल्ला. 
+      पोषण सहाय्य म्हणजे मुलांना, गर्भवती महिलांना आणि स्तनपान करणाऱ्या मातांना संतुलित व पौष्टिक आहार पुरवणे, ज्यामुळे कुपोषण, 
+      अशक्तपणा (अ‍ॅनिमिया) आणि अपुरी वाढ टाळता येते.">Supplementary nutrition and counseling.
+    Nutrition support means providing balanced and nutritious food to children, 
+      pregnant women, and lactating mothers to prevent malnutrition, anemia, and poor growth</p>
+    </article>
+
+    <article class="card" data-en-title="Health Checkups" data-mr-title="आरोग्य तपासण्या">
+      <h3 data-en="Health Checkups" data-mr="आरोग्य तपासण्या">Health Checkups</h3>
+      <p data-en="Regular medical checkups for children.
+      Health checkups help in early detection of health problems and ensure timely treatment 
+      for a healthy mother and child." data-mr="बालकांसाठी नियमित वैद्यकीय तपासणी.
+      आरोग्य तपासणीमुळे आरोग्याच्या समस्या लवकर ओळखता येतात आणि वेळीच उपचार मिळतात, 
+      ज्यामुळे माता आणि बालक निरोगी राहतात.">Regular medical checkups for children.
+    Health checkups help in early detection of health problems and 
+    ensure timely treatment for a healthy mother and child.</p>
+    </article>
+
+    <article class="card" data-en-title="Preschool Education" data-mr-title="पूर्व-शाळा शिक्षण">
+      <h3 data-en="Preschool Education" data-mr="पूर्व-शाळा शिक्षण">Preschool Education</h3>
+      <p data-en="Early learning and stimulation.
+      Preschool education helps children build a strong foundation for 
+      learning and overall development before entering school." data-mr="प्रारंभिक शिक्षण आणि बौद्धिक प्रोत्साहन.
+      पूर्वशालेय शिक्षण मुलांना शिकण्यासाठी मजबूत पाया तयार करण्यास मदत करते आणि 
+      शाळेत प्रवेश करण्यापूर्वी त्यांच्या सर्वांगीण विकासाला चालना देते.">Early learning and stimulation.
+    Preschool education helps children build a strong foundation for 
+    learning and overall development before entering school.</p>
+    </article>
+  </section>
+</main>
+
+<footer><p>© 2025 ICDS Information Portal</p></footer>
+
+<script src="assets/script.js"></script>
+</body>
+</html>

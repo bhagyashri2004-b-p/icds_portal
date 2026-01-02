@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Login - ICDS</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header>
+  <div class="topbar">
+    <h1 id="title" data-en="ICDS Information Portal" data-mr="ICDS माहिती पोर्टल">ICDS Information Portal</h1>
+    <div class="controls">
+      <input type="search" id="searchBar" placeholder="Search..." oninput="doSearch(this.value)">
+      <button type="button" id="themeBtn" onclick="toggleTheme()" title="Toggle theme">🌙</button>
+      <button type="button" id="langBtn" onclick="toggleLang()" title="Toggle language">MR/EN</button>
+      <button type="button" onclick="downloadPDF()" title="Download PDF">📄</button>
+    </div>
+  </div>
+  <nav>
+    <a href="index.html" data-en="Home" data-mr="मुख्यपृष्ठ">Home</a>
+    <a href="about.html" data-en="About" data-mr="माहिती">About</a>
+    <a href="features.html" data-en="Features" data-mr="वैशिष्ट्ये">Features</a>
+    <a href="gallery.html" data-en="Gallery" data-mr="गॅलरी">Gallery</a>
+    <a href="schemes.html" data-en="Schemes" data-mr="योजना">Schemes</a>
+    <a href="contact.html" data-en="Contact" data-mr="संपर्क">Contact</a>
+    <a href="login.html" data-en="Login" data-mr="लॉगिन" class="active">Login</a>
+  </nav>
+</header>
+
+<main class="content">
+  <h2 data-en="Login" data-mr="लॉगिन">Login</h2>
+  <form class="contact-form" onsubmit="event.preventDefault(); alert('Demo login — static site');">
+    <input type="text" placeholder="Username" placeholder-mr="वापरकर्तानाव" required>
+    <input type="password" placeholder="Password" placeholder-mr="पासवर्ड" required>
+    <button type="submit" data-en="Login" data-mr="लॉगिन" >Login</button>
+  </form>
+  <p data-en="(Demo login — no authentication on static site)" data-mr="(डेमो लॉगिन — स्थिर साइटवर प्रामाणीकरण नाही)"> (Demo login — no authentication on static site) </p>
+</main>
+
+<footer><p>© 2025 ICDS Information Portal</p></footer>
+<script src="assets/script.js"></script>
+</body>
+</html>

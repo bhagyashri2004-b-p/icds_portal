@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>About - ICDS</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header>
+  <div class="topbar">
+    <h1 id="title" data-en="ICDS Information Portal" data-mr="ICDS माहिती पोर्टल">ICDS Information Portal</h1>
+    <div class="controls">
+      <input type="search" id="searchBar" placeholder="Search..." oninput="doSearch(this.value)">
+      <button type="button" id="themeBtn" onclick="toggleTheme()" title="Toggle theme">🌙</button>
+      <button type="button" id="langBtn" onclick="toggleLang()" title="Toggle language">MR/EN</button>
+      <button type="button" onclick="downloadPDF()" title="Download PDF">📄</button>
+    </div>
+  </div>
+  <nav>
+    <a href="index.html" data-en="Home" data-mr="मुख्यपृष्ठ">Home</a>
+    <a href="about.html" data-en="About" data-mr="माहिती" class="active">About</a>
+    <a href="features.html" data-en="Features" data-mr="वैशिष्ट्ये">Features</a>
+    <a href="gallery.html" data-en="Gallery" data-mr="गॅलरी">Gallery</a>
+    <a href="schemes.html" data-en="Schemes" data-mr="योजना">Schemes</a>
+    <a href="contact.html" data-en="Contact" data-mr="संपर्क">Contact</a>
+    <a href="login.html" data-en="Login" data-mr="लॉगिन">Login</a>
+  </nav>
+</header>
+
+<main id="searchable" class="content">
+  <h2 data-en="What is ICDS?" data-mr="ICDS म्हणजे काय?">What is ICDS?</h2>
+  <p data-en="The Integrated Child Development Services (ICDS) is a government program that provides food, preschool education, and health services to children under 6 years and their mothers.
+   ICDS (Integrated Child Development Services) is a government programme started in 1975 to improve the health, nutrition, and early education of children below 6 years, 
+   and to support pregnant and lactating mothers. It works mainly through Anganwadi Centres, which provide services like supplementary nutrition, 
+   health check-ups, immunization, referral services, and preschool education.
+  The main purpose of ICDS is to reduce malnutrition, illness, and child mortality, and to ensure that children grow healthy and ready for school. 
+  It also spreads awareness among families about nutrition, hygiene, and child care. ICDS plays an important role in building a strong foundation for children and improving the overall well-being of mothers and families."
+     data-mr="एकात्मिक बाल विकास सेवा (ICDS) हा एक सरकारी कार्यक्रम आहे जो 6 वर्षांखालील मुलांना आणि त्यांच्या आईंना अन्न, पूर्व-शाळा शिक्षण आणि आरोग्य सेवा पुरवतो. 
+     ICDS (एकात्मिक बाल विकास सेवा) ही भारत सरकारची योजना आहे जी 1975 साली सुरू झाली. या योजनेचा उद्देश ० ते ६ वर्ष वयोगटातील मुलांचे आरोग्य, पोषण आणि पूर्व-प्राथमिक शिक्षण सुधारणे हा आहे. 
+     तसेच गर्भवती आणि स्तनपान करणाऱ्या महिलांना योग्य पोषण आणि आरोग्यसेवा देणे हेही या योजनेचे महत्त्वाचे काम आहे.
+  ICDS अंतर्गत प्रत्येक गावात आणि शहरात अंगणवाडी केंद्रे चालवली जातात. येथे मुलांना पूरक पोषण, आरोग्य तपासणी, लसीकरण, आवश्यकतेनुसार रेफरल सेवा आणि पूर्व-प्राथमिक शिक्षण दिले जाते. 
+  महिलांना आरोग्यविषयक मार्गदर्शन आणि पोषणाबाबत सल्ला दिला जातो.
+  या योजनेमुळे मुलांमधील कुपोषण, आजारपण आणि बालमृत्यू कमी करण्यास मदत होते. तसेच मुलांचा सर्वांगीण विकास होऊन ते शाळेसाठी तयार होतात. ICDS ही मातांचे आणि मुलांचे स्वास्थ्य सुधारण्यासाठी अत्यंत महत्त्वाची योजना आहे.">
+     The Integrated Child Development Services (ICDS) is a government program that provides food, preschool education, and health services to 
+     children under 6 years and their mothers.ICDS (Integrated Child Development Services) is a government programme started in 1975 to improve 
+     the health, nutrition, and early education of children below 6 years, and to support pregnant and lactating mothers. It works mainly through Anganwadi Centres, 
+     which provide services like supplementary nutrition, health check-ups, immunization, referral services, and preschool education.
+    The main purpose of ICDS is to reduce malnutrition, illness, and child mortality, and to ensure that children grow healthy and ready for school. 
+    It also spreads awareness among families about nutrition, hygiene, and child care. ICDS plays an important role in building a strong foundation for children and improving the overall well-being of mothers and families.
+  </p>
+
+  <h3 data-en="Objectives" data-mr="उद्दिष्टे">Objectives</h3>
+  <ul>
+    <li data-en="Improve nutrition levels" data-mr="पोषण पातळी सुधारणे">Improve nutrition levels</li>
+    <li data-en="Provide preschool education" data-mr="पूर्व-शाळा शिक्षण देणे">Provide preschool education</li>
+    <li data-en="Promote health awareness" data-mr="आरोग्य आणि जागरूकता वाढवणे">Promote health awareness</li>
+    <li data-en="Support mothers & children" data-mr="आई-बाळाचे समर्थन करणे">Support mothers & children</li>
+    <li data-en="Improve the health and nutrition of children (0–6 years).To make sure children grow healthy and strong." 
+    data-mr="० ते ६ वर्ष वयोगटातील मुलांचे आरोग्य व पोषण सुधारण्यासाठी.
+      म्हणजेच मुलांचा शारीरिक व मानसिक विकास चांगला व्हावा."></li>
+  </ul>
+  </ul>
+</main>
+
+<footer><p>© 2025 ICDS Information Portal</p></footer>
+<script src="assets/script.js"></script>
+</body>
+</html>
